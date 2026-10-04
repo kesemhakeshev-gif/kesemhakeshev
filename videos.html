@@ -461,114 +461,8 @@
 <!-- VIDEOS -->
 <section class="videos-section">
     <div class="videos-inner">
-        <div class="videos-grid">
-
-            <div class="video-card reveal" onclick="openVideo('CCW8HkJ807o')">
-                <div class="thumb-wrap">
-                    <img src="https://img.youtube.com/vi/CCW8HkJ807o/hqdefault.jpg" alt="קושי בקבלת החלטות" loading="lazy">
-                    <div class="shorts-badge">SHORTS</div>
-                    <div class="play-btn">
-                        <div class="play-circle">
-                            <svg width="22" height="22" viewBox="0 0 24 24" fill="#1d4ed8"><polygon points="5,3 19,12 5,21"/></svg>
-                        </div>
-                    </div>
-                </div>
-                <div class="card-body">
-                    <div class="card-title">קושי בקבלת החלטות</div>
-                </div>
-            </div>
-
-            <div class="video-card reveal" onclick="openVideo('zZvDOm-3kA4')">
-                <div class="thumb-wrap">
-                    <img src="https://img.youtube.com/vi/zZvDOm-3kA4/hqdefault.jpg" alt="למה קפה מרדים את אנשי הקשב" loading="lazy">
-                    <div class="shorts-badge">SHORTS</div>
-                    <div class="play-btn">
-                        <div class="play-circle">
-                            <svg width="22" height="22" viewBox="0 0 24 24" fill="#1d4ed8"><polygon points="5,3 19,12 5,21"/></svg>
-                        </div>
-                    </div>
-                </div>
-                <div class="card-body">
-                    <div class="card-title">למה קפה מרדים את אנשי הקשב</div>
-                </div>
-            </div>
-
-            <div class="video-card reveal" onclick="openVideo('JE656YRiKaI')">
-                <div class="thumb-wrap">
-                    <img src="https://img.youtube.com/vi/JE656YRiKaI/hqdefault.jpg" alt="זוגיות עם קשב" loading="lazy">
-                    <div class="shorts-badge">SHORTS</div>
-                    <div class="play-btn">
-                        <div class="play-circle">
-                            <svg width="22" height="22" viewBox="0 0 24 24" fill="#1d4ed8"><polygon points="5,3 19,12 5,21"/></svg>
-                        </div>
-                    </div>
-                </div>
-                <div class="card-body">
-                    <div class="card-title">זוגיות עם קשב</div>
-                </div>
-            </div>
-
-            <div class="video-card reveal" onclick="openVideo('JRLcW5zPPcI')">
-                <div class="thumb-wrap">
-                    <img src="https://img.youtube.com/vi/JRLcW5zPPcI/hqdefault.jpg" alt="תסמונת המתחזה" loading="lazy">
-                    <div class="shorts-badge">SHORTS</div>
-                    <div class="play-btn">
-                        <div class="play-circle">
-                            <svg width="22" height="22" viewBox="0 0 24 24" fill="#1d4ed8"><polygon points="5,3 19,12 5,21"/></svg>
-                        </div>
-                    </div>
-                </div>
-                <div class="card-body">
-                    <div class="card-title">תסמונת המתחזה</div>
-                </div>
-            </div>
-
-            <div class="video-card reveal" onclick="openVideo('gBlGJeHNFxA')">
-                <div class="thumb-wrap">
-                    <img src="https://img.youtube.com/vi/gBlGJeHNFxA/hqdefault.jpg" alt="פרפקציוניזם" loading="lazy">
-                    <div class="shorts-badge">SHORTS</div>
-                    <div class="play-btn">
-                        <div class="play-circle">
-                            <svg width="22" height="22" viewBox="0 0 24 24" fill="#1d4ed8"><polygon points="5,3 19,12 5,21"/></svg>
-                        </div>
-                    </div>
-                </div>
-                <div class="card-body">
-                    <div class="card-title">פרפקציוניזם</div>
-                </div>
-            </div>
-
-            <div class="video-card reveal" onclick="openVideo('aT6YdYx7lXA')">
-                <div class="thumb-wrap">
-                    <img src="https://img.youtube.com/vi/aT6YdYx7lXA/hqdefault.jpg" alt="למה הקשב קוטע אתכם באמצע משפט" loading="lazy">
-                    <div class="shorts-badge">SHORTS</div>
-                    <div class="play-btn">
-                        <div class="play-circle">
-                            <svg width="22" height="22" viewBox="0 0 24 24" fill="#1d4ed8"><polygon points="5,3 19,12 5,21"/></svg>
-                        </div>
-                    </div>
-                </div>
-                <div class="card-body">
-                    <div class="card-title">למה הקשב קוטע אתכם באמצע משפט</div>
-                </div>
-            </div>
-
-            <div class="video-card reveal" onclick="openVideo('hbeJSGlGbRk')">
-                <div class="thumb-wrap">
-                    <img src="https://img.youtube.com/vi/hbeJSGlGbRk/hqdefault.jpg" alt="למה קשה לADHD להתחיל משימות" loading="lazy">
-                    <div class="shorts-badge">SHORTS</div>
-                    <div class="play-btn">
-                        <div class="play-circle">
-                            <svg width="22" height="22" viewBox="0 0 24 24" fill="#1d4ed8"><polygon points="5,3 19,12 5,21"/></svg>
-                        </div>
-                    </div>
-                </div>
-                <div class="card-body">
-                    <div class="card-title">למה קשה ל-ADHD להתחיל משימות</div>
-                </div>
-            </div>
-
-        </div>
+        <!-- הכרטיסים נבנים אוטומטית מהרשימה VIDEOS בתחתית הקובץ -->
+        <div class="videos-grid" id="videosGrid"></div>
 
         <!-- YouTube CTA -->
         <div class="yt-cta reveal">
@@ -628,6 +522,49 @@
 </footer>
 
 <script>
+    // ══════════════════════════════════════════════
+    //  רשימת הסרטונים — כדי להחליף סרטון, משנים רק כאן.
+    //  id = מה שבא אחרי youtube.com/shorts/ ולפני הסימן ?
+    // ══════════════════════════════════════════════
+    const VIDEOS = [
+        { id: '7KfPrAoYz2M', title: 'למה יותר קל לי לפתור לאחרים את החיים מאשר לעזור לעצמי' },
+        { id: 'mwLF_Fsuro4', title: 'איך אפשר להצליח בעזרת התחלה מכוערת' },
+        { id: 'obDx2i54VlA', title: 'למה יש לי כל כך הרבה סימניות פתוחות ותמונות שמורות' },
+        { id: 'MLahsUcPRrE', title: 'למה אני שוכח בקשה שביקשו ממני לפני שנייה' },
+        { id: 'dpM8pJqjWLw', title: 'מה אתם אוהבים יותר: חופש או שגרה?' },
+        { id: 'iWWmkidbOuk', title: 'למה התוכן של ADHD יכול לעניין גם מי שאין לו הפרעת קשב' },
+        { id: 'r-78d3q8klg', title: 'למה עשר דקות בפלאפון יכולות לגרום לי לא לישון עד 2:00 בלילה' },
+        { id: 'jdKL8JiCivc', title: 'למה קשה לנו לצאת מהאוטו כשחוזרים הביתה' },
+        { id: 'KpuTQeHb5ZM', title: 'למה אני הולך לקנות חלב וחוזר עם הכל חוץ מחלב' },
+        { id: '3-zyR0OUe34', title: 'איך טעות אחת עלולה לגרום לנו להרגיש כישלון' },
+        { id: '7G7FdEJlj3c', title: 'מצאתי שיטה מעולה לסדר את החיים, אז למה היא לא מחזיקה מעמד?' },
+        { id: 'JReeZ8G8Oqo', title: 'למה אני אומר "בסדר" ושנייה אחר כך שוכח מה אמרתי' },
+    ];
+
+    // Build cards
+    const grid = document.getElementById('videosGrid');
+    VIDEOS.forEach(v => {
+        const card = document.createElement('div');
+        card.className = 'video-card reveal';
+        card.addEventListener('click', () => openVideo(v.id));
+        card.innerHTML = `
+            <div class="thumb-wrap">
+                <img src="https://img.youtube.com/vi/${v.id}/hqdefault.jpg" alt="" loading="lazy">
+                <div class="shorts-badge">SHORTS</div>
+                <div class="play-btn">
+                    <div class="play-circle">
+                        <svg width="22" height="22" viewBox="0 0 24 24" fill="#1d4ed8"><polygon points="5,3 19,12 5,21"/></svg>
+                    </div>
+                </div>
+            </div>
+            <div class="card-body">
+                <div class="card-title"></div>
+            </div>`;
+        card.querySelector('img').alt = v.title;
+        card.querySelector('.card-title').textContent = v.title;
+        grid.appendChild(card);
+    });
+
     // Mobile menu
     const menuBtn = document.getElementById('menuBtn');
     const mobileMenu = document.getElementById('mobileMenu');
