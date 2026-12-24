@@ -7,17 +7,20 @@
     <meta name="description" content="משה מדינה – מאמן אישי בהתמחות ADHD, סופר ויוצר קסם הקשב. המוח שלכם לא מקולקל – הוא פשוט בנוי אחרת.">
     <!-- Open Graph -->
     <meta property="og:type" content="website">
-    <meta property="og:url" content="https://kesemhakeshev.co.il/">
+    <meta property="og:url" content="https://kesemhakeshev-gif.github.io/kesemhakeshev/">
     <meta property="og:title" content="קסם הקשב – משה מדינה | ADHD ושינוי">
     <meta property="og:description" content="המוח שלכם לא מקולקל – הוא פשוט בנוי אחרת. כלים, ספרים וליווי אישי לאנשים עם ADHD.">
-    <meta property="og:image" content="moshe-profile.jpeg">
+    <meta property="og:image" content="https://kesemhakeshev-gif.github.io/kesemhakeshev/moshe-profile.jpeg">
     <meta property="og:locale" content="he_IL">
     <!-- Twitter -->
     <meta name="twitter:card" content="summary_large_image">
     <meta name="twitter:title" content="קסם הקשב – משה מדינה">
     <meta name="twitter:description" content="המוח שלכם לא מקולקל – הוא פשוט בנוי אחרת.">
-    <meta name="twitter:image" content="moshe-profile.jpeg">
-    <link rel="canonical" href="https://kesemhakeshev.co.il/">
+    <meta name="twitter:image" content="https://kesemhakeshev-gif.github.io/kesemhakeshev/moshe-profile.jpeg">
+    <link rel="canonical" href="https://kesemhakeshev-gif.github.io/kesemhakeshev/">
+    <script type="application/ld+json">
+    {"@context":"https://schema.org","@type":"Person","name":"משה מדינה","jobTitle":"מאמן אישי ADHD","url":"https://kesemhakeshev-gif.github.io/kesemhakeshev/","telephone":"054-234-7839"}
+    </script>
     <link href="https://fonts.googleapis.com/css2?family=Heebo:wght@300;400;500;700;900&display=swap" rel="stylesheet">
     <style>
         :root {
@@ -865,8 +868,17 @@
             .book-content { padding: 2rem 1.5rem; }
             .book-title { font-size: 1.75rem; }
 
+            .sticky-cta { display: block; }
+            footer { padding-bottom: 5.5rem; }
+
             section { padding: 3.5rem 0; }
         }
+
+        /* ─── STICKY MOBILE CTA ─── */
+        .sticky-cta{display:none;position:fixed;bottom:0;right:0;left:0;z-index:90;padding:.7rem 1rem;
+            background:rgba(15,31,61,.95);backdrop-filter:blur(12px);border-top:1px solid rgba(255,255,255,.1)}
+        .sticky-cta a{display:block;text-align:center;background:var(--orange);color:#fff;font-weight:800;
+            padding:.85rem;border-radius:999px;text-decoration:none;font-size:1rem}
 
         /* ─── SCROLL REVEAL ─── */
         .reveal {
@@ -898,6 +910,7 @@
         </a>
 
         <ul class="nav-links">
+            <li><a href="index.html">דף הבית</a></li>
             <li><a href="about.html">מי אני?</a></li>
             <li><a href="book.html">הספר</a></li>
             <li><a href="#tools">כלים ✨</a></li>
@@ -912,13 +925,13 @@
     </div>
 
     <div class="mobile-menu" id="mobileMenu">
+        <a href="index.html">דף הבית</a>
         <a href="about.html">מי אני?</a>
         <a href="book.html">הספר "קסם וקשב"</a>
         <a href="#tools">כלים וקסמים ✨</a>
         <a href="videos.html">סרטונים וטיפים</a>
         <a href="articles.html">מאמרים</a>
-        <a href="learning-style.html">איך המוח שלי לומד?</a>
-        <a href="coaching.html" class="m-cta">לליווי אישי ואימון קשב 🤝</a>
+        <a href="coaching.html" class="m-cta">ליווי אישי</a>
     </div>
 </nav>
 
@@ -986,6 +999,7 @@
             <div class="coaching-point">ביטחון עצמי ותחושת מסוגלות</div>
             <div class="coaching-point">פריצת גבולות והגשמה עצמית</div>
         </div>
+        <p style="font-size:1rem; color:rgba(255,255,255,0.85); font-weight:700; margin-bottom:1.5rem;">350 ₪ למפגש · שיחת היכרות ללא עלות</p>
         <a href="coaching.html" class="btn-primary">לכל הפרטים על התהליך ←</a>
     </div>
 </section>
@@ -1207,7 +1221,7 @@
         <div class="footer-links">
             <a href="coaching.html">ליווי אישי</a>
             <a href="about.html">מי אני?</a>
-            <a href="https://kesemhakeshev-gif.github.io/book001/" target="_blank">הספר</a>
+            <a href="book.html">הספר</a>
             <a href="articles.html">מאמרים</a>
             <a href="videos.html">סרטונים</a>
             <a href="#tools">כלים</a>
@@ -1216,6 +1230,9 @@
         <div class="footer-copy">© 2026 קסם הקשב – משה מדינה | כל הזכויות שמורות</div>
     </div>
 </footer>
+
+<!-- STICKY MOBILE CTA -->
+<div class="sticky-cta"><a href="https://wa.me/972542347839">בואו נדבר בוואטסאפ ←</a></div>
 
 <script>
     // Mobile menu
